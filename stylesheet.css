@@ -1,0 +1,24 @@
+.contact-box {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.contact-box summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.contact-box textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
